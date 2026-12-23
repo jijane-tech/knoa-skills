@@ -1,0 +1,34 @@
+# KNOA Skills
+
+[**knoa-knowledge**](skills/knoa-knowledge/SKILL.md) lets an AI assistant search your archived KNOA collections, read matching passages and cite the original sources.
+
+> 只查「市场研究」知识库，整理三个增长案例，逐条附上原文出处。
+
+## 安装与配置
+
+需要 Node.js 22.13 或更高版本，无需安装 npm 依赖。
+
+1. 下载本仓库，将 [knoa-knowledge](skills/knoa-knowledge) 整个文件夹复制到 AI 客户端的 Skills 目录，保留其中的 scripts 文件夹。
+2. 在 KNOA 的「设置 → 连接 AI 客户端」中为当前客户端创建专用密钥。
+3. 在客户端环境中设置 `KNOA_BASE_URL` 为可信的 KNOA 站点根地址（例如 `https://knoa.example.org`），将 `KNOA_API_KEY` 保存到客户端的密钥管理器。仅本机回环地址可使用 HTTP。
+
+**权限范围**　密钥可读取账号下所有知识库的已归档资料。指定知识库只会筛选本次搜索结果。检索内容会发送给 AI 客户端，请勿将密钥粘贴到聊天或提交到 Git。
+
+## Quick start
+
+Copy the entire `skills/knoa-knowledge` folder into your client's skills directory. Use Node.js 22.13+ and set `KNOA_BASE_URL` to your trusted HTTPS origin. Create a dedicated key in **Settings → Connect AI clients** and store it privately as `KNOA_API_KEY`. The key covers all archived collections. Retrieved content goes to the client.
+
+Run these commands from the repository root with both variables configured. Replace the example IDs with values from the preceding results.
+
+```sh
+cd skills/knoa-knowledge
+node scripts/knoa.mjs list
+node scripts/knoa.mjs search "增长" --base "collection-id" --limit 5
+node scripts/knoa.mjs get "item-id"
+```
+
+Omit `--base` to search across collections. To continue reading, append the returned numeric `nextOffset` to the get command.
+
+## Offline tests
+
+Run `node --test tests/knowledge.test.mjs` from the repository root. Tests use mock responses and require no credentials.
