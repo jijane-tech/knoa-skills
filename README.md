@@ -32,3 +32,7 @@ Omit `--base` to search across collections. To continue reading, append the retu
 ## Offline tests
 
 Run `node --test tests/knowledge.test.mjs` from the repository root. Tests use mock responses and require no credentials.
+
+## License
+
+[MIT](LICENSE) © 2026 jijane-tech
