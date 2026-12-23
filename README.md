@@ -1,8 +1,12 @@
-# KNOA Skills
+# KNOA Skills · 你的 AI 外脑
 
-[**knoa-knowledge**](skills/knoa-knowledge/SKILL.md) lets an AI assistant search your archived KNOA collections, read matching passages and cite the original sources.
+KNOA 是你的 AI 外脑。读过的文章、划过的重点，存进 KNOA，等到写作、做研究或拿主意时，哪怕只记得一个模糊的想法，也能让 AI 帮你找回原文、串起线索。
 
-> 只查「市场研究」知识库，整理三个增长案例，逐条附上原文出处。
+用 [**knoa-knowledge**](skills/knoa-knowledge/SKILL.md) 把 KNOA 接到常用的 AI 助手里，就可以这样问：
+
+> 我记得读过一篇文章，说新用户注册后别急着教他所有功能。帮我找找那篇文章，再结合我收藏的其他案例，看看我们的新手引导可以怎么改。记得附上原文链接。
+
+**KNOA is your AI second brain.** Connect it to your AI assistant to recall what you’ve read, connect ideas across saved sources, and trace answers back to the original passages.
 
 ## 安装与配置
 
